@@ -1,6 +1,6 @@
 Last updated: January 23
 
-Issue tracking is on [GitHub Issues](https://github.com/codeforatlanta/homestead/issues).
+Issue tracking is on [GitHub Issues](https://github.com/codeforatlanta/homestead/issues). To be added to this project as a collaborator, message Luigi on Slack.
 
 Slack chat is in #homestead-application. Sign up to the [Code for Atlanta Slack](http://slack.codeforatlanta.org) if you're not yet on it.
 
