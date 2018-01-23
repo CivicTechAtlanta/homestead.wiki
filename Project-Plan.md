@@ -1,6 +1,7 @@
 Last updated: January 23
 
 Issue tracking is on [GitHub Issues](https://github.com/codeforatlanta/homestead/issues).
+Slack chat is in #homestead-application. Sign up to the [Code for Atlanta Slack](http://slack.codeforatlanta.org) if you're not yet on it.
 
 ## Overview
 
