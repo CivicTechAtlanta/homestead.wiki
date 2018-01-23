@@ -1,5 +1,3 @@
-# Project Plan
-
 Last updated: January 23
 
 ## Overview
