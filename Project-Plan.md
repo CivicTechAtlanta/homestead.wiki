@@ -8,7 +8,7 @@ Slack chat is in #homestead-application. Sign up to the [Code for Atlanta Slack]
 
 We're partnering with [Atlanta Legal Aid Society](https://www.atlantalegalaid.org/), which helps low-income people meet basic needs through free civil legal services. Most homeowners in Georgia qualify for a [property tax homestead exemption](https://dor.georgia.gov/property-tax-exemptions). However, older people often do not apply for the benefit, as they're unaware or unable to follow the online process.
 
-Here's the [current online process](https://www.qpublic.net/ga/fulton/homestead_inst.html). Before working on this project, imagine yourself going through the process and figuring out how to apply for the homestead exemption.
+Here's the [current online process](https://www.qpublic.net/ga/fulton/homestead_inst.html) for Fulton County. Before working on this project, imagine yourself going through the process and figuring out how to apply for the homestead exemption.
 
 We're very much inspired by [GetCalFresh](https://www.getcalfresh.org/), a better way for residents of California to apply for SNAP (food stamps). GetCalFresh is a *Digital Assister*. It helps the applicant navigate a previously-difficult and time-consuming process. It presents the applicant with a significantly better user experience than what already exists. Similarly, this project will:
 
