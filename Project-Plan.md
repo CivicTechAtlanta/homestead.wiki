@@ -1,4 +1,4 @@
-Last updated: January 23
+Last updated: Feb 11
 
 Issue tracking is on [GitHub Issues](https://github.com/codeforatlanta/homestead/issues). To be added to this project as a collaborator, message Luigi on Slack.
 
@@ -38,9 +38,5 @@ Because we're asking for personally-identifiable information (PII), we must foll
 
 We're going to be using [Nuxt.js](https://nuxtjs.org/guide), a framework for building universal [Vue.js](https://vuejs.org/) applications.
 
-We'd also like to explore building the app on the [JAMstack](https://jamstack.org/). Can the Nuxt app be hosted as as a static website that talks to some external back-end API? If so, let's try using AWS technologies to host it:
-
-* [S3](https://aws.amazon.com/s3/) and [CloudFront](https://aws.amazon.com/cloudfront/) for the static assets (HTML/CSS/JS)
-* [Lambda](https://aws.amazon.com/lambda/) for background processing like generating the PDF and emailing it out
-* [AppSync](https://aws.amazon.com/blogs/aws/introducing-amazon-appsync/) for GraphQL
+We'd also like to explore building the app on the [JAMstack](https://jamstack.org/). Can the Nuxt app be hosted as as a static website that talks to some external back-end API? If so, let's try using [Firebase](https://firebase.google.com/products/) to host it.
 
